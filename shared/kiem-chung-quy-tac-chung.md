@@ -8,8 +8,9 @@ File này là cổng kiểm tra nhanh. Chi tiết nằm ở `shared/chuan-dung-c
 - [ ] Phân tích chính tích cực có điều kiện đúng bằng chứng; rủi ro ở mục riêng với ngưỡng, dấu hiệu, hành động.
 - [ ] Màu ngữ nghĩa theo ngân sách diện tích: chủ đạo tối đa khoảng 15%, mốc/dự phóng tối đa khoảng 5%, đỏ tối đa khoảng 3%, ít nhất khoảng 70% giấy/trung tính; một series bão hòa mỗi biểu đồ.
 - [ ] Heading 1 là Phần lớn nhất; Heading 2 gộp mục và kết luận một dòng; title ngắn khẳng định; mục lục đồng bộ trang đích, heading Phần không kèm khoảng trang.
-- [ ] Font theo brief từng báo cáo; không tự áp hay tự bỏ Arial; wordmark ASEAN SECURITIES giữ serif vàng đồng.
-- [ ] Logo ASEAN Securities ở bìa/mục lục/trang cuối hợp lý; không gắn logo doanh nghiệp lên ảnh AI trừ brief rõ.
+- [ ] Font theo brief từng báo cáo; không tự áp hay tự bỏ Arial; wordmark ASEAN SECURITIES giữ serif, màu theo biến thể nền.
+- [ ] Flow doanh nghiệp đúng thứ tự DHC v9: giới thiệu → cơ cấu sở hữu → hệ sinh thái/mô hình kinh doanh → vị thế doanh nghiệp → chuỗi giá trị → ngành/cạnh tranh/triển vọng/xu thế → tài chính → dự phóng → luận điểm → định giá/khuyến nghị → rủi ro/kiểm chứng; không nhảy cóc sang luận điểm khi chưa giới thiệu doanh nghiệp.
+- [ ] Logo ASEAN Securities hòa vào background: nền tối dùng bản trắng/ngà, nền sáng dùng bản xanh sâu/vàng đồng, nền trong suốt, không hộp/viền/bóng/sticker, đặt vùng yên tĩnh cùng trục lưới bìa và đọc rõ ở ảnh thu nhỏ; không gắn logo doanh nghiệp lên ảnh AI trừ brief rõ.
 - [ ] Ảnh sắc nét đúng tỷ lệ; workflow chỉ ở quy trình thật, mỗi bước một hành động và hệ quả kinh tế, trần khoảng 10 trang; cấm panorama mỏng và thumbnail trang trí.
 - [ ] Chart theo quan hệ dữ liệu, giàu thông tin, lấp panel; dumbbell trải rộng, mốc chung một lần, nhãn không chồng; ma trận hai trục thật; bản đồ động lực–chỉ tiêu–ngưỡng thay SWOT bốn ô.
 - [ ] Cấm text/chart cụt, khoảng trắng chết, KPI lưới + bảng lặp, cột text thưa + chart xếp chồng, chart ít điểm, biểu đồ trùng, nhãn giàn giáo, vệt màu mép trang, dải kết luận đóng khung.

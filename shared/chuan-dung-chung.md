@@ -170,7 +170,7 @@ Quy tắc nhịp:
 ### 15. Typography, màu và nền
 
 - Font theo brief mới nhất của từng báo cáo; không tự áp hay tự bỏ Arial cho báo cáo khác khi brief chưa nói. Khi brief chốt Arial, dùng Arial thật: Regular, Bold, Italic, Bold Italic. Hệ reset bỏ Arial, dùng Noto Serif Display + Noto Sans trong phạm vi bản được giao hệ đó.
-- Ngoại lệ duy nhất: wordmark ASEAN SECURITIES trong logo giữ serif vàng đồng.
+- Ngoại lệ duy nhất: wordmark ASEAN SECURITIES trong logo giữ serif, màu đổi theo biến thể nền để hòa với background.
 - Không gọi Liberation Sans, DejaVu Sans hay font tương thích metric là Arial. Máy chưa có Arial thật thì cài từ nguồn hợp lệ, kiểm tra tên font nhúng trong PDF và QA lại toàn bộ trang sau đổi font.
 - Thân bài quanh cỡ 23 ở khổ hiển thị 1920×1080, giãn dòng thoáng. Heading to và dẫn trang.
 - Đọc toàn trang ở 1920×1080 và 1280×720 không cần zoom liên tục.
@@ -184,10 +184,13 @@ Quy tắc nhịp:
 
 ### 16. Logo và nhận diện
 
-- Logo ASEAN Securities đặt trang trọng, hợp lý, tiết chế ở bìa, mục lục và trang cuối hoặc điểm nhận diện chính.
-- Không lặp dày ở mọi trang, không đè ảnh/biểu đồ, không nhỏ tới mức mất nhận diện.
-- Giữ đúng tỷ lệ và màu vàng đồng. Nền trong suốt hoặc trắng sạch.
-- File logo bị cắt chữ phải dựng lại wordmark trọn vẹn, tuyệt đối không để chữ cụt.
+- Logo ASEAN Securities phải hòa vào background, không dán lên background. Đặt trang trọng, hợp lý, tiết chế ở bìa, mục lục và trang cuối hoặc điểm nhận diện chính; không lặp dày ở mọi trang, không nhỏ tới mức mất nhận diện.
+- Chọn biến thể logo theo độ sáng và màu nền ngay tại vị trí đặt: nền tối hoặc ảnh tối dùng bản trắng/ngà đơn sắc như bìa DHC v9; nền sáng dùng bản xanh sâu/đen kết hợp vàng đồng nguyên bản; nền màu ngành trung tính dùng bản đơn sắc có tương phản cao nhất. Không ép logo vàng đồng lên nền làm logo chìm, lệch tông hoặc khó đọc.
+- Logo dùng nền trong suốt thật. Cấm hộp trắng/đen, viền, bóng đổ, badge hoặc mảng màu cứng sau logo khiến logo nổi như sticker.
+- Đặt logo ở vùng nền yên tĩnh, cùng trục lưới với dòng giới thiệu loại báo cáo và tiêu đề bìa, khoảng trống quanh logo tối thiểu bằng chiều cao biểu tượng, kích thước đủ nhận diện nhưng không tranh với tên doanh nghiệp.
+- Khi ảnh bìa hòa vào nền bằng gradient/masking, lớp làm tối hoặc scrim sau logo phải tan dần vào ảnh và nền, không để vệt cắt cứng. Logo rơi vào vùng ảnh bận thì dời sang vùng nền phẳng hoặc xử lý gradient cục bộ, không thêm khung che.
+- Giữ đúng tỷ lệ, biểu tượng, wordmark và dòng phụ trọn vẹn; chỉ đổi màu theo biến thể nền, không đổi hình, không cắt chữ. File logo bị cắt chữ phải dựng lại wordmark trọn vẹn.
+- QA bìa ở khổ đầy đủ và ảnh thu nhỏ: logo đọc rõ, màu thuộc cùng hệ với background/palette, không chìm, không nổi tách khỏi trang. Mục lục và trang cuối dùng cùng logic biến thể theo nền.
 - Không gắn logo doanh nghiệp lên ảnh AI, dù đè góc hay tích hợp trong cảnh, trừ brief yêu cầu rõ.
 
 ### 18. Chọn hình theo quan hệ dữ liệu

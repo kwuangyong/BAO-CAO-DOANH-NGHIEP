@@ -28,15 +28,30 @@ Mỗi luận điểm một trang. Đào sâu tới mức ra quyết định đư
 
 ### 8. Báo cáo doanh nghiệp/cổ phiếu
 
-Cấu trúc năm phần tiếng Việt:
+Flow chuẩn chốt 29/12/2026 theo báo cáo DHC v9 (38 trang), thay cấu trúc năm phần cũ. Thân báo cáo không bắt đầu bằng luận điểm, định giá hay chuỗi giá trị khi người đọc chưa biết doanh nghiệp là ai, ai sở hữu và doanh nghiệp kiếm tiền bằng cách nào. Bìa và tóm tắt vẫn trả lời quyết định trước theo kiến trúc giám đốc khối; thân báo cáo đi theo flow nền tảng dưới đây, hai lớp này không mâu thuẫn.
 
-1. Luận điểm đầu tư.
-2. Cỗ máy tài sản.
-3. Điểm nghẽn tài chính.
-4. Tranh luận định giá.
-5. Quyết định đầu tư.
+Thứ tự chuẩn:
 
-Tên phần có thể thích ứng theo ngành nhưng giữ mạch quyết định, văn phong học thuật và chuyên nghiệp.
+- Bìa: tên doanh nghiệp, mã/sàn, ngành, câu luận điểm và hành động/vùng giá nếu brief hoặc mô hình đã chốt căn cứ.
+- Tóm tắt: thông tin cơ bản, biểu đồ giá, khuyến nghị/quan điểm, dự phóng, luận điểm, yếu tố theo dõi; trang tóm tắt thứ hai cho triển vọng và xu thế ngành khi ngành là biến quyết định.
+- Mục lục: đồng bộ chương, mục con và trang đích với thân báo cáo.
+1. Giới thiệu doanh nghiệp: doanh nghiệp là ai, lịch sử hình thành theo dòng thời gian, sản phẩm/dịch vụ, quy mô, vị trí và dấu ấn vận hành.
+2. Cơ cấu sở hữu: cổ đông và quản trị, mức cô đặc, sở hữu nước ngoài, cổ phiếu tự do chuyển nhượng, thanh khoản, giao dịch nội bộ và hệ quả cho quyết định đầu tư.
+3. Hệ sinh thái và mô hình kinh doanh: sơ đồ tổ chức, công ty con/liên kết, ai trả tiền, nguồn doanh thu, cấu trúc chi phí, nhu cầu vốn, dòng tiền và loại trừ giao dịch nội bộ khi hợp nhất.
+4. Vị thế doanh nghiệp: quy mô/công suất/tài sản, hiệu quả so với doanh nghiệp so sánh và hiệu quả hoạt động qua chu kỳ.
+5. Chuỗi giá trị: bức tranh tổng thể Đầu vào → Sản xuất/Vận hành → Sản phẩm/Dịch vụ → Đầu ra, rồi đi sâu từng khâu và từng mảng gồm định mức, giá thành, công suất/dự án, sản lượng–giá bán–doanh thu–biên, mức tự chủ, cấu trúc vốn dự án, tiền khả dụng và cầu nối biên lợi nhuận. Ngành tài chính đổi khâu chuỗi theo bảng cân đối hoặc mảng dịch vụ nhưng giữ nguyên vị trí chương này.
+6. Vị thế ngành Việt Nam so với thế giới, hoặc vị thế thị trường đích của doanh nghiệp.
+7. Cạnh tranh ngành: đối thủ cùng thang đo, công suất/thị phần, lợi thế chi phí, địa lý, chất lượng và điểm giao hàng/dịch vụ.
+8. Triển vọng ngành: cân đối cung–cầu, công suất hiệu dụng, điểm gãy theo thời gian và dư địa hấp thụ.
+9. Xu thế ngành: thay đổi cấu trúc nguồn cung, cầu, công nghệ, chính sách và điều kiện để xu thế chuyển thành cơ hội của doanh nghiệp.
+10. Tình hình tài chính: chu kỳ lợi nhuận, chất lượng lợi nhuận, dòng tiền, bảng cân đối và khả năng tài trợ tăng trưởng/cổ tức.
+11. Triển vọng kinh doanh: dự phóng doanh thu, lợi nhuận, EPS, tăng tải/hấp thụ chi phí cố định và giả định gánh kết quả.
+12. Luận điểm đầu tư: mỗi luận điểm một trang, đủ cơ chế, truyền dẫn tới EPS/dòng tiền, độ nhạy và ngưỡng bác bỏ.
+13. Định giá và khuyến nghị: công thức nhìn thấy được, kiểm chứng chéo, kịch bản theo điều kiện quan sát được, ma trận độ nhạy và hành động theo vùng giá nếu có căn cứ.
+- Rủi ro và kiểm chứng luận điểm: ngưỡng lớn, dấu hiệu nhận biết và hành động tương ứng.
+- Phụ lục bằng chứng nếu có, rồi thông tin liên hệ và khuyến cáo.
+
+Được gộp hoặc tách chương con theo ngành, nhưng không đảo thứ tự logic: doanh nghiệp là ai → ai sở hữu → hệ sinh thái/mô hình kinh doanh → vị thế doanh nghiệp → chuỗi giá trị → thị trường/cạnh tranh/triển vọng ngành → tài chính → dự phóng → luận điểm → định giá/khuyến nghị → rủi ro/kiểm chứng. Chương thiếu dữ liệu phải ghi giới hạn và thu hẹp kết luận, không nhảy cóc sang luận điểm. Chi tiết cách trình bày từng chương theo mẫu DHC ở `references/flow-bao-cao-doanh-nghiep-dhc-v9.md`.
 
 Trang tóm tắt một cổ phiếu:
 
@@ -46,7 +61,7 @@ Trang tóm tắt một cổ phiếu:
 
 Research doanh nghiệp theo chuỗi:
 
-Chuỗi giá trị → nghiên cứu thị trường → mô hình kinh doanh → bốn động cơ doanh thu/chi phí/vốn/cạnh tranh → quan điểm đầu tư → mô hình tài chính ba báo cáo liên kết → định giá → quyết định đầu tư.
+Giới thiệu doanh nghiệp → cơ cấu sở hữu/quản trị → hệ sinh thái/mô hình kinh doanh → vị thế doanh nghiệp → chuỗi giá trị → vị thế ngành/cạnh tranh/triển vọng/xu thế → tình hình tài chính → triển vọng kinh doanh/dự phóng → luận điểm đầu tư → định giá/khuyến nghị → rủi ro/kiểm chứng.
 
 Bắt buộc có:
 

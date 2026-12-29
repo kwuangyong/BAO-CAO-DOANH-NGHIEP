@@ -38,7 +38,7 @@
 
 - Giữ mặt báo cáo sạch mà không bỏ truy vết. Nguồn, phương pháp, giả định và lịch sử sửa số nằm đầy đủ ở repo, mô hình và ghi chú nội bộ để kiểm chứng từng số khi cần.
 
-- Viết cấu trúc báo cáo một cổ phiếu bằng năm phần tiếng Việt thay cho các Act tiếng Anh của mẫu cũ. Cấu trúc báo cáo ngành theo bảy lớp ở tài liệu tham chiếu báo cáo ngành.
+- Viết báo cáo một cổ phiếu theo flow chuẩn DHC v9: bìa → tóm tắt → mục lục → giới thiệu doanh nghiệp → cơ cấu sở hữu → hệ sinh thái/mô hình kinh doanh → vị thế doanh nghiệp → chuỗi giá trị → vị thế ngành/cạnh tranh/triển vọng/xu thế → tình hình tài chính → triển vọng kinh doanh → luận điểm đầu tư → định giá/khuyến nghị → rủi ro/kiểm chứng → liên hệ/khuyến cáo. Không dùng cấu trúc năm phần cũ và không nhảy cóc sang luận điểm khi chưa giới thiệu doanh nghiệp, sở hữu và mô hình kinh doanh. Cấu trúc báo cáo ngành theo bảy lớp ở tài liệu tham chiếu báo cáo ngành.
 
 - Giữ đúng phạm vi và năm của từng số. Không áp tỷ trọng của một năm cho năm khác và không gán tỷ lệ toàn ngành thành tỷ lệ riêng của doanh nghiệp.
 
@@ -126,7 +126,7 @@
 
 - Màu theo ngân sách diện tích và vai trò ngữ nghĩa: màu chủ đạo tối đa khoảng 15 phần trăm diện tích trang, màu mốc và dự phóng tối đa khoảng 5 phần trăm, đỏ tối đa khoảng 3 phần trăm chỉ cho số âm và rủi ro, ít nhất khoảng 70 phần trăm là giấy và trung tính. Một series bão hòa mỗi biểu đồ, phần so sánh để xám hoặc sage. Bảng kẻ dòng, không đầu bảng phủ màu kín. Palette cụ thể suy từ ngành và brief, mã màu của hệ reset mẫu chỉ dùng khi brief chốt hệ đó.
 
-- Font theo brief mới nhất của từng báo cáo. Không tự áp Arial hay tự bỏ Arial cho báo cáo khác khi brief chưa nói. Wordmark ASEAN SECURITIES giữ serif vàng đồng, logo chỉ đặt ở điểm nhận diện chính và không để chữ cụt. Ảnh minh họa sắc nét đúng tỷ lệ, bỏ note phủ định kiểu không khuyến nghị, không giá mục tiêu khỏi mặt báo cáo.
+- Font theo brief mới nhất của từng báo cáo. Không tự áp Arial hay tự bỏ Arial cho báo cáo khác khi brief chưa nói. Wordmark ASEAN SECURITIES giữ serif, màu logo đổi theo biến thể nền để hòa vào background: nền tối dùng trắng/ngà, nền sáng dùng xanh sâu/vàng đồng, nền trong suốt, không hộp/viền/bóng/sticker; logo chỉ đặt ở điểm nhận diện chính và không để chữ cụt. Ảnh minh họa sắc nét đúng tỷ lệ, bỏ note phủ định kiểu không khuyến nghị, không giá mục tiêu khỏi mặt báo cáo.
 
 - Trang có workflow vận hành thật thì sinh ảnh theo từng bước mang thông tin, mỗi bước một hành động và hệ quả kinh tế, trần khoảng mười trang workflow trong một báo cáo ngành. Cấm ảnh workflow ở tóm tắt, vĩ mô, dự phóng, định giá, rủi ro và giả định chưa xác minh. Ma trận phải có hai trục thật, vị trí từng đối tượng và vùng hành động. Dumbbell trải rộng panel, mốc chung ghi một lần, giá trị và chênh ở cột riêng, nhãn không chồng.
 

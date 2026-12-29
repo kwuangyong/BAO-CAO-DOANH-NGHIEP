@@ -5,6 +5,10 @@ của giám đốc khối phòng ngày 24/12/2026. Gói đầy đủ ở
 `examples/dhc-mau-chuan-giam-doc/` gồm hệ thiết kế, bản đồ 38 trang và đối
 chiếu chuẩn hiện hành. File này chỉ giữ phần áp dụng khi dựng báo cáo.
 
+## Cập nhật flow 29/12/2026
+
+Flow và cách trình bày hiện hành theo báo cáo DHC v9 ở `references/flow-bao-cao-doanh-nghiep-dhc-v9.md`: giới thiệu doanh nghiệp → cơ cấu sở hữu → hệ sinh thái/mô hình kinh doanh → vị thế doanh nghiệp → chuỗi giá trị → vị thế ngành/cạnh tranh/triển vọng/xu thế → tài chính → triển vọng kinh doanh → luận điểm → định giá/khuyến nghị → rủi ro/kiểm chứng. Logo ASEAN Securities trên bìa phải hòa vào background theo biến thể nền, nền tối dùng bản trắng/ngà, không hộp/viền/bóng/sticker. Khi file này và file flow v9 mâu thuẫn về thứ tự chương hoặc logo bìa, file flow v9 thắng.
+
 ## Thứ tự ưu tiên người dùng chốt 24/12/2026
 
 Lấy kiến trúc quyết định của giám đốc khối trước, rồi mới đến chuẩn của người
