@@ -60,7 +60,7 @@ tiêu để lấp bìa.
 - Palette suy từ ngành, trong mẫu là xanh ngọc đậm và vàng đồng của ngành
   giấy. Màu chính cho doanh nghiệp và kỳ nhấn, màu nhấn cho mốc so sánh và
   kịch bản, đỏ chỉ cho âm và rủi ro.
-- Dự phóng và kịch bản gạch chéo, lịch sử để đặc, giữ quy ước ở mọi hình.
+- Phân biệt dự phóng và kịch bản bằng nhãn kỳ và màu mốc, không gạch chéo thừa; quy ước gạch chéo của mẫu lịch sử chỉ áp khi brief/template yêu cầu rõ.
 - Số lớn luôn có mốc so sánh cùng phạm vi, số minh họa luôn ghi giả định và
   giới hạn, chỗ dễ cộng trùng hoặc khác mẫu số phải chặn ngay tại trang.
 
